@@ -59,7 +59,6 @@ A game state is `(police_position, thief_position, turn)`.
 This is a search-based decision step: it recommends the police's next move for the current state. It does not automatically animate or repeatedly run the whole chase. To make a playable/animated game, call the search again after updating the police/thief positions each turn and add the GUI/visualization.
 
 ## Team information
-- Team name: [Add team name]
 - Member 1: [Yara Ashraf Elshabrawy] — [202500896]
 - Member 2: [Marwan Emad Swedan] — [202501259]
 - Member 3: [Yousef Islam Adel] — [202500770]
@@ -68,4 +67,3 @@ This is a search-based decision step: it recommends the police's next move for t
 
 ## References
 - Course project specification: *Intelligent Systems Mini Project — Search Algorithms*.
-- Add citations here for any external code or sources used. Do not submit copied public code without citing it.
